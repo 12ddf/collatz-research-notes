@@ -1,2 +1,0 @@
-common prefixes at odd starts 1..1023
-pairs by length [43435, 14311, 4615, 1411, 385, 85, 13]

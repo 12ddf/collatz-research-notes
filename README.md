@@ -1,56 +1,30 @@
-# Collatz Research Notes · 考拉兹猜想研究手记
+# 考拉兹猜想研究手记 · Collatz Research Notes
 
-**奇径手记 · Odd Paths**　｜　R01–R70　｜　v0.1.1
+从 7 和 29 出发，每次做 $3x+1$ 后除尽因子 2。两条路都先到 11，再到 17。**只合并了一次。** 如果两条路在不同时间相遇，或被第三条路接起来，该怎样数？
 
-Research notes on the **Collatz conjecture (3x+1)**, also known as the Syracuse or hailstone problem. Topics include inverse trees, first hitting times, coalescence and natural density of basins for **3x+b** with fixed positive odd b. The conjecture remains open here.
+**[失败记录与反例](failures.md)**　按问题查阅 60 条数学记录和 1 条文献更正。
 
-[English research guide](collatz-research-guide.md) · [Machine-readable index](catalog.json) · [57 failed approaches](obstacles/README.md) · [Open problems](open/README.md) · [Python checks](checks/README.md)
+## 轨道怎样合并
 
-## 从一次合流读起
+| 问题 | 得到了什么 |
+| --- | --- |
+| [不同步的相遇怎样计数？](math/finite-components.md) | 比较两张有限图中消失的最小代表，得到与猜想等价的级数判据。还缺发散下界。 |
+| [只看最后回落的一支够吗？](math/terminal-branches.md) | 构造在高处合并的无穷多对轨道。另一个例子中，全部来源是末支的 8 倍。 |
+| [首次到 1 和中途合并能一起算吗？](math/first-hits.md) | 起点按倒平方加权时，可和性估计在临界指数也成立。 |
 
-从 7 和 29 出发，把 $3x+1$ 中所有因子 2 除掉，第一步两者都到 11，第二步都到 17。我们见到了几次合流？
+## 还有哪些限制
 
-第一次有两条路汇成一条。第二次只剩一条。如果每一步都拿最初的两个起点来数，同一件事就被算了两次。[第 70 轮](results/collatz-r70-first-hits-and-coalescence.md)从这个区别出发，研究还有多少未到 1 的轨道真正遇到了一起。
+| 问题 | 得到了什么 |
+| --- | --- |
+| [广义 $3x+b$ 的吸引域有自然密度吗？](math/basin-density.md) | 对每个固定正奇数 $b$ 和每条周期都存在。这里给出一种证明。 |
+| [限制奇步次数，前驱能增加多少？](math/predecessor-growth.md) | 对任意目标集合，前缀比例的统一增长上界有最优底数 $3/2$。 |
+| [限制下降次数，末端有多少种？](math/bounded-descents.md) | 两端满足指定乘法群条件时，末端只有有限种。 |
+| [两条路径的编码能有多像？](math/path-edit-distance.md) | 用整除条件给出正向和逆向路径的编辑距离下界。 |
+| [还能辨认出一个三进位吗？](math/ternary-digit.md) | 算出从难以分辨到可以分辨的正态过渡曲线。 |
+| [逆路径能用公平随机位描述吗？](math/inverse-paths.md) | 固定满足条件的根，按前驱密度抽样时，足够长的等长分段上可同时匹配累计奇步数。 |
+| [最低点相位落入的格子有多重？](math/minimum-phase.md) | 按质量抽格并缩放后，极限是三维标准正态向量长度的常数倍。 |
+| [三进余数表的幂和为什么会突增？](math/fractional-moments.md) | 一个中途筛选就能把指数增长改为收敛，即使筛去的总权趋于零。 |
 
-**这里没有解决 Collatz 猜想。** 这是由人参与选题、判断和整理，使用 AI 辅助推导、编程与复核的研究笔记。数学主张仍需独立复核。欢迎指出最先出错的一行。
+这些推导有 AI 参与，欢迎复核。**考拉兹猜想在这里仍未解决。**
 
-## 从一个问题读起
-
-| 想知道什么 | 从这里开始 |
-|---|---|
-| 哪几项可能有新的数学内容？ | [八项成果，每项附英文摘要和证明入口](results/README.md) |
-| 以前试过哪些路，失败在哪一步？ | [57 条失败记录](obstacles/README.md) · [F-57 的假供给](obstacles/f57.md) |
-| 结论已有先例，证明还有哪些读法？ | [同题异证与先例](related/README.md) · [A002 与所有固定正奇数参数](related/collatz-a002-3x-plus-b-basin-density.md) |
-| 下一步可以试什么？ | [开放问题](open/README.md) · [R70 之后的续写办法](continuation/README.md) |
-| 怎样找到某一行推导？ | [记号](GUIDE.md) · [七十轮目录](archive/archive/ROUNDS.md) · [命题](archive/03_CLAIMS.md) · [文献](archive/04_SOURCES.md) |
-
-想先读一份短证明，可以看 [R47 的前驱扩张界](results/collatz-r47-predecessor-growth.md)。想用反例检查自己的证明，可以从 [N001](related/n001.md) 开始。研究临界行为的读者可以直接读 [R69](results/collatz-r69-ternary-fractional-moments.md)。
-
-## 按研究主题查找
-
-| Topic | 入口 |
-|---|---|
-| Inverse trees and predecessors | [R62 · 无限逆路径](results/collatz-r62-inverse-path-coupling.md) · [R47 · 前驱扩张](results/collatz-r47-predecessor-growth.md) |
-| Arithmetic of Collatz orbits | [R34 · 下降步有界](results/collatz-r34-bounded-descents.md) · [R24、R38 · 路径编辑距离](results/collatz-r24-r38-path-edit-distance.md) |
-| Ternary digits and fractional moments | [R55 · 单个三进位](results/collatz-r55-ternary-digit-transition.md) · [R69 · 临界指数](results/collatz-r69-ternary-fractional-moments.md) |
-| Local mass, first hits and coalescence | [R66 · 最低点相位](results/collatz-r66-minimum-phase-mass.md) · [R70 · 首达与合流](results/collatz-r70-first-hits-and-coalescence.md) |
-| Generalized Collatz maps and basin density | [A002 · 正奇数参数的吸引域自然密度](related/collatz-a002-3x-plus-b-basin-density.md) · [先例与证明路线](related/README.md) |
-
-## 自己动手核对
-
-在 GitHub 上直接点链接阅读公式。下载后，双击根目录的 `index.html` 可离线检索和阅读 Markdown 源文。
-
-在仓库根目录运行下列命令，只需 Python 3.10 或更新版本的标准库。
-
-```sh
-python check.py r70
-python check.py
-```
-
-第一行复算 R70。第二行核对文件、目录、链接和全部精选实验。有限核对不能代替一般证明。[复算范围](checks/README.md) · [更正记录](CORRECTIONS.md) · [版本记录](CHANGELOG.md) · [反馈方式](CONTRIBUTING.md)
-
-## 使用与署名
-
-欢迎把这里的结果、反例和程序用于自己的研究、课程或产品。引用时写上《奇径手记》、相关编号和版本，就能帮下一位读者找回证据。复用文字、图表与代码请按 [许可说明](LICENSE.md) 保留相应信息。另有 [引用示例](CITATION.md)。
-
-*Odd Paths is a collection of working proofs, failed approaches and reproducible finite checks for the Collatz problem. The conjecture remains open here.*
+奇径手记 · [署名与许可](LICENSE.md) · [其他同题证法](https://github.com/12ddf/collatz-research-notes/blob/0efd2c05192c0a2a7daed27a06bb6bf05a305e66/related/README.md) · [早期手稿与程序](https://github.com/12ddf/collatz-research-notes/tree/0efd2c05192c0a2a7daed27a06bb6bf05a305e66)
