@@ -1,0 +1,11 @@
+L = 1 mean(1 mod 3) = 8/3
+L = 2 mean(1 mod 3) = 43/9
+L = 3 mean(1 mod 3) = 184/27
+L = 4 mean(1 mod 3) = 709/81
+L = 5 mean(1 mod 3) = 287/27
+L = 6 mean(1 mod 3) = 3031/243
+L = 7 mean(1 mod 3) = 31279/2187
+L = 8 mean(1 mod 3) = 105742/6561
+L = 9 mean(1 mod 3) = 352658/19683
+inverse implications checked = 81814
+H depth = 9 classes = 19683 mean = 1

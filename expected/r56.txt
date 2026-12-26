@@ -1,0 +1,9 @@
+visits 6 pairs 92 targets 63 max 4 fourth 908
+visits 9 pairs 866 targets 502 max 7 fourth 26738
+visits 12 pairs 7509 targets 4101 max 9 fourth 337815
+short 14 2 14 successes 2048 targets 2048 min 1085 unit-min 722 small [606, 137, 27, 6]
+short 14 4 14 successes 712 targets 659 min 384 unit-min 256 small [185, 40, 8, 1]
+short 14 8 14 successes 318 targets 293 min 172 unit-min 112 small [74, 17, 3, 0]
+111100 checked 2048 instances
+fork k 18 z 40191 xp 203471 u 171679 meet 257519 target 1466657
+z-arm 40191 60287 90431 135647 203471 305207 457811 686717 1030076 515038 257519

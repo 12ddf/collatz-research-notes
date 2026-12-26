@@ -1,0 +1,78 @@
+{
+  "schema": "collatz-r05-finite-block-check-v1",
+  "source_odd_max": 511,
+  "max_budget": 2,
+  "r_cap": 7,
+  "j_cap": 5,
+  "closure_identity_checks": 500,
+  "forward_sources_checked": 255,
+  "unknown": [],
+  "forward_reverse_membership_checks": 30,
+  "generated_layer_sizes": [
+    {
+      "j": 2,
+      "R": 0,
+      "generated_states": 2
+    },
+    {
+      "j": 2,
+      "R": 1,
+      "generated_states": 6
+    },
+    {
+      "j": 2,
+      "R": 2,
+      "generated_states": 18
+    },
+    {
+      "j": 3,
+      "R": 0,
+      "generated_states": 1
+    },
+    {
+      "j": 3,
+      "R": 1,
+      "generated_states": 0
+    },
+    {
+      "j": 3,
+      "R": 2,
+      "generated_states": 0
+    },
+    {
+      "j": 4,
+      "R": 0,
+      "generated_states": 1
+    },
+    {
+      "j": 4,
+      "R": 1,
+      "generated_states": 4
+    },
+    {
+      "j": 4,
+      "R": 2,
+      "generated_states": 9
+    },
+    {
+      "j": 5,
+      "R": 0,
+      "generated_states": 3
+    },
+    {
+      "j": 5,
+      "R": 1,
+      "generated_states": 13
+    },
+    {
+      "j": 5,
+      "R": 2,
+      "generated_states": 34
+    }
+  ],
+  "limitations": [
+    "Inverse r values are capped in this check; the report sums all r analytically.",
+    "Only finite forward sources are compared; no density or terminal moment estimate is inferred from samples."
+  ],
+  "script_sha256": "f31a5cf8d1d5ad7db5b2059f230918b6c749aad9a13e897d96aae1535d476c04"
+}

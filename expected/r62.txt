@@ -1,0 +1,13 @@
+62.3: M=8 n=8 r=1..60 exact OK
+62.31: z=1..40 n=0..18 all q incl. first returns OK
+62.7.2: extra = 0 excluded d = 1..14 next sign negative; certified rational bounds
+62.7.2: extra = 1 excluded d = 1..20 next sign negative; certified rational bounds
+m k Z #words max(N/z) L
+6 4 13 2 1/10 729/832
+8 5 18 2 1/8 1701/2048
+10 6 22 2 1/8 6561/8192
+12 7 27 3 1/20 72171/81920
+14 8 31 4 1/13 282123/327680
+16 9 36 5 1/10 1121931/1310720
+18 10 40 6 1/10 2302911/2621440
+20 11 45 13 1/8 6908733/8388608

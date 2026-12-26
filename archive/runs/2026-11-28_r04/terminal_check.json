@@ -1,0 +1,70 @@
+{
+  "source_limit": 256,
+  "unknown": [],
+  "detected_other_cycle_starts": [],
+  "terminal_counts": {
+    "0": 9,
+    "2": 234,
+    "3": 4,
+    "4": 6,
+    "5": 3
+  },
+  "checks": [
+    {
+      "J": 1,
+      "target": 4,
+      "direct_count": 254,
+      "pure_powers_count": 7,
+      "last_odd_tail_count": 247,
+      "harmonic_lhs": "77108597570411838914926498280322340888087838322345690975452944565016828677403599202403783591102954570302978217/16674490806895842671659008751776385350270324508909651849955453691538889375930032935391666564679008085339616000",
+      "harmonic_rhs": "77108597570411838914926498280322340888087838322345690975452944565016828677403599202403783591102954570302978217/16674490806895842671659008751776385350270324508909651849955453691538889375930032935391666564679008085339616000"
+    },
+    {
+      "J": 2,
+      "target": 16,
+      "direct_count": 18,
+      "pure_powers_count": 5,
+      "last_odd_tail_count": 13,
+      "harmonic_lhs": "164422043247197/592931114361600",
+      "harmonic_rhs": "164422043247197/592931114361600"
+    },
+    {
+      "J": 3,
+      "target": 64,
+      "direct_count": 12,
+      "pure_powers_count": 3,
+      "last_odd_tail_count": 9,
+      "harmonic_lhs": "7984924743971/84704444908800",
+      "harmonic_rhs": "7984924743971/84704444908800"
+    },
+    {
+      "J": 4,
+      "target": 256,
+      "direct_count": 4,
+      "pure_powers_count": 1,
+      "last_odd_tail_count": 3,
+      "harmonic_lhs": "35114957/1763757312",
+      "harmonic_rhs": "35114957/1763757312"
+    },
+    {
+      "J": 5,
+      "target": 1024,
+      "direct_count": 0,
+      "pure_powers_count": 0,
+      "last_odd_tail_count": 0,
+      "harmonic_lhs": "0",
+      "harmonic_rhs": "0"
+    },
+    {
+      "J": 6,
+      "target": 4096,
+      "direct_count": 0,
+      "pure_powers_count": 0,
+      "last_odd_tail_count": 0,
+      "harmonic_lhs": "0",
+      "harmonic_rhs": "0"
+    }
+  ],
+  "note": "j=0 denotes powers of two. Finite decomposition only; no uniform moment or infinite tail bound is proved.",
+  "script_sha256": "27ed8440982add2670767e2b518fa2bc5932fcfb8e6adc58678b3d0e6295a3d5"
+}

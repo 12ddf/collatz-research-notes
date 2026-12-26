@@ -1,0 +1,388 @@
+{
+  "schema": "collatz-t008-v1",
+  "parameter_b": 5,
+  "start_lo": 1,
+  "start_hi_exclusive": 1000000,
+  "total_starts": 999999,
+  "per_new_path_step_cap": 1000000,
+  "height_cap": null,
+  "integer_arithmetic": "Python arbitrary precision",
+  "memory_policy": "unbounded memo dictionaries; no imposed cap; cache sizes recorded",
+  "counts": {
+    "1": 140991,
+    "5": 199999,
+    "19": 496421,
+    "23": 92970,
+    "187": 32530,
+    "347": 37088
+  },
+  "unknown_count": 0,
+  "pointwise_mismatch_count": 0,
+  "matches_user_counts": true,
+  "cycles": {
+    "1": {
+      "odd": [
+        1
+      ],
+      "shortcut": [
+        1,
+        4,
+        2
+      ],
+      "valuations": [
+        3
+      ],
+      "minimal_odd_period": 1,
+      "minimal_shortcut_period": 3
+    },
+    "19": {
+      "odd": [
+        19,
+        31,
+        49
+      ],
+      "shortcut": [
+        19,
+        31,
+        49,
+        76,
+        38
+      ],
+      "valuations": [
+        1,
+        1,
+        3
+      ],
+      "minimal_odd_period": 3,
+      "minimal_shortcut_period": 5
+    },
+    "5": {
+      "odd": [
+        5
+      ],
+      "shortcut": [
+        5,
+        10
+      ],
+      "valuations": [
+        2
+      ],
+      "minimal_odd_period": 1,
+      "minimal_shortcut_period": 2
+    },
+    "23": {
+      "odd": [
+        23,
+        37,
+        29
+      ],
+      "shortcut": [
+        23,
+        37,
+        58,
+        29,
+        46
+      ],
+      "valuations": [
+        1,
+        2,
+        2
+      ],
+      "minimal_odd_period": 3,
+      "minimal_shortcut_period": 5
+    },
+    "187": {
+      "odd": [
+        187,
+        283,
+        427,
+        643,
+        967,
+        1453,
+        1091,
+        1639,
+        2461,
+        1847,
+        2773,
+        2081,
+        781,
+        587,
+        883,
+        1327,
+        1993
+      ],
+      "shortcut": [
+        187,
+        283,
+        427,
+        643,
+        967,
+        1453,
+        2182,
+        1091,
+        1639,
+        2461,
+        3694,
+        1847,
+        2773,
+        4162,
+        2081,
+        3124,
+        1562,
+        781,
+        1174,
+        587,
+        883,
+        1327,
+        1993,
+        2992,
+        1496,
+        748,
+        374
+      ],
+      "valuations": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        3,
+        2,
+        1,
+        1,
+        1,
+        5
+      ],
+      "minimal_odd_period": 17,
+      "minimal_shortcut_period": 27
+    },
+    "347": {
+      "odd": [
+        347,
+        523,
+        787,
+        1183,
+        1777,
+        667,
+        1003,
+        1507,
+        2263,
+        3397,
+        2549,
+        1913,
+        359,
+        541,
+        407,
+        613,
+        461
+      ],
+      "shortcut": [
+        347,
+        523,
+        787,
+        1183,
+        1777,
+        2668,
+        1334,
+        667,
+        1003,
+        1507,
+        2263,
+        3397,
+        5098,
+        2549,
+        3826,
+        1913,
+        2872,
+        1436,
+        718,
+        359,
+        541,
+        814,
+        407,
+        613,
+        922,
+        461,
+        694
+      ],
+      "valuations": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4,
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "minimal_odd_period": 17,
+      "minimal_shortcut_period": 27
+    }
+  },
+  "shortcut_stats": {
+    "executed_steps": 1591000,
+    "max_explored_path": 181,
+    "max_observed_integer": 336487075618,
+    "cache_entries": 1591000
+  },
+  "syracuse_stats": {
+    "executed_odd_steps": 795520,
+    "max_explored_odd_path": 114,
+    "max_observed_integer": 672974151236,
+    "cache_entries": 795520
+  },
+  "shortcut_seconds": 2.0829181999997672,
+  "syracuse_seconds": 1.4574740000007296,
+  "labels_encoding": "zlib of uint16 little endian, one label per start in increasing order; 0=unknown",
+  "labels_uncompressed_sha256": "e4bc310f2b8ed9282b98a3cf09422a381ef6975193c0dbb59566a19a5f52ac92",
+  "script_sha256": "b14e4d740ee73112540e35e858a258e256febf325b3166d36dd640cbe67973ee",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "argv": [
+    "experiments\\t008_reproduce_3x5_v1.py",
+    "--limit",
+    "1000000",
+    "--step-cap",
+    "1000000",
+    "--out",
+    "experiments\\results\\t008_v1"
+  ],
+  "disjoint_windows": [
+    {
+      "lo_inclusive": 1,
+      "hi_exclusive": 100001,
+      "counts": {
+        "1": 14165,
+        "5": 20000,
+        "19": 49575,
+        "23": 9286,
+        "187": 3213,
+        "347": 3761
+      }
+    },
+    {
+      "lo_inclusive": 100001,
+      "hi_exclusive": 200001,
+      "counts": {
+        "1": 14121,
+        "5": 20000,
+        "19": 49503,
+        "23": 9387,
+        "187": 3244,
+        "347": 3745
+      }
+    },
+    {
+      "lo_inclusive": 200001,
+      "hi_exclusive": 300001,
+      "counts": {
+        "1": 14104,
+        "5": 20000,
+        "19": 49554,
+        "23": 9326,
+        "187": 3271,
+        "347": 3745
+      }
+    },
+    {
+      "lo_inclusive": 300001,
+      "hi_exclusive": 400001,
+      "counts": {
+        "1": 14135,
+        "5": 20000,
+        "19": 49520,
+        "23": 9344,
+        "187": 3270,
+        "347": 3731
+      }
+    },
+    {
+      "lo_inclusive": 400001,
+      "hi_exclusive": 500001,
+      "counts": {
+        "1": 14082,
+        "5": 20000,
+        "19": 49683,
+        "23": 9281,
+        "187": 3249,
+        "347": 3705
+      }
+    },
+    {
+      "lo_inclusive": 500001,
+      "hi_exclusive": 600001,
+      "counts": {
+        "1": 14117,
+        "5": 20000,
+        "19": 49697,
+        "23": 9213,
+        "187": 3287,
+        "347": 3686
+      }
+    },
+    {
+      "lo_inclusive": 600001,
+      "hi_exclusive": 700001,
+      "counts": {
+        "1": 14076,
+        "5": 20000,
+        "19": 49793,
+        "23": 9368,
+        "187": 3060,
+        "347": 3703
+      }
+    },
+    {
+      "lo_inclusive": 700001,
+      "hi_exclusive": 800001,
+      "counts": {
+        "1": 14127,
+        "5": 20000,
+        "19": 49559,
+        "23": 9193,
+        "187": 3446,
+        "347": 3675
+      }
+    },
+    {
+      "lo_inclusive": 800001,
+      "hi_exclusive": 900001,
+      "counts": {
+        "1": 14142,
+        "5": 20000,
+        "19": 49755,
+        "23": 9145,
+        "187": 3298,
+        "347": 3660
+      }
+    },
+    {
+      "lo_inclusive": 900001,
+      "hi_exclusive": 1000000,
+      "counts": {
+        "1": 13922,
+        "5": 19999,
+        "19": 49782,
+        "23": 9427,
+        "187": 3192,
+        "347": 3677
+      }
+    }
+  ],
+  "limits": "Finite classification only; explored-path lengths with memoization are not total hitting times; observed heights depend on map and are not complete orbit maxima."
+}

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.zlib binary
+index.html linguist-generated=true
+catalog.json linguist-generated=true
+SHA256SUMS linguist-generated=true

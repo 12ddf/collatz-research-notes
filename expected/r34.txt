@@ -1,0 +1,2 @@
+segments: 1018 shifted equations: 24335 rising ends: 487 longest segment: 15
+exact excluded-shift counterexamples: 21
